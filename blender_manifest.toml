@@ -1,0 +1,11 @@
+schema_version = "0.1.0"
+id = "quick_rope_panel"
+name = "Quick Rope"
+version = "1.0.0"
+tagline = "Area lights (track to model),light intensity & color, camera distance, model rotation animation"
+maintainer = "Wei Sheng Huang"
+type = "add-on"
+tags = ["Development"]
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2025 namsil"]
